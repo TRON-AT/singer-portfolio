@@ -282,9 +282,9 @@
             letter-spacing: 0.01em;
             text-decoration: none;
             color: #fff;
-            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), 
-                        box-shadow 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        filter 0.3s ease;
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+                box-shadow 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+                filter 0.3s ease;
             flex: 1;
             justify-content: center;
             min-width: 140px;
@@ -297,7 +297,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(circle at center, rgba(255,255,255,0.3) 0%, transparent 70%);
+            background: radial-gradient(circle at center, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
             opacity: 0;
             transition: opacity 0.4s ease;
             pointer-events: none;
@@ -407,7 +407,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.2) 0%, transparent 50%);
+            background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
             opacity: 0;
             transition: opacity 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
             pointer-events: none;
@@ -435,8 +435,8 @@
             justify-content: center;
             border-radius: 16px;
             transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        box-shadow 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        filter 0.3s ease;
+                box-shadow 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+                filter 0.3s ease;
             position: relative;
             z-index: 1;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
@@ -522,7 +522,7 @@
             content: '';
             position: absolute;
             inset: -50%;
-            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
             opacity: 0;
             transition: opacity 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
             pointer-events: none;
@@ -927,8 +927,8 @@
             letter-spacing: 0.04em;
             cursor: pointer;
             transition: background 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        box-shadow 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+                transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+                box-shadow 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -942,7 +942,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(circle at center, rgba(255,255,255,0.2) 0%, transparent 70%);
+            background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
             opacity: 0;
             transition: opacity 0.4s ease;
             pointer-events: none;
@@ -1056,8 +1056,8 @@
         .reveal {
             opacity: 0;
             transform: translateY(24px);
-            transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1), 
-                        transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1),
+                transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
             will-change: opacity, transform;
         }
 
@@ -1079,7 +1079,8 @@
         }
 
         /* ─── ENHANCED HOVER ANIMATIONS ─── */
-        a, button {
+        a,
+        button {
             position: relative;
             transition: all 0.3s ease;
         }
@@ -1143,7 +1144,7 @@
         .sec-heading,
         .enq-big {
             transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1),
-                        opacity 0.6s ease;
+                opacity 0.6s ease;
         }
 
         /* ─── SMOOTH SECTION TRANSITIONS ─── */
@@ -1234,12 +1235,11 @@
 <body>
 
     <!-- ─── PORTRAIT ─── -->
-    
+
 
     <!-- ─── HERO ─── -->
     <section class="hero">
-        <img class="hero-img" src="hero.jpg" alt="Nikhil Shetty"
-            onerror="this.style.display='none'">
+        <img class="hero-img" src="hero.jpg" alt="Nikhil Shetty" onerror="this.style.display='none'">
         <div class="hero-overlay"></div>
 
         <nav class="hero-nav">
@@ -1314,24 +1314,26 @@
     <section class="social-connect-sec">
         <div class="sc-heading">Connect with <em>Nikhil</em></div>
         <p class="sc-sub">Follow on Spotify for new releases • Subscribe on YouTube for performances</p>
-        
+
         <div class="social-grid">
-            <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g" 
-               target="_blank" class="social-card" title="Listen on Spotify">
+            <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g" target="_blank"
+                class="social-card" title="Listen on Spotify">
                 <div class="social-icon social-icon-sp">
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                        <path
+                            d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
                     </svg>
                 </div>
                 <div class="social-label">Spotify</div>
                 <div class="social-desc">Listen to Albums</div>
             </a>
 
-            <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" 
-               target="_blank" class="social-card" title="Subscribe on YouTube">
+            <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" target="_blank" class="social-card"
+                title="Subscribe on YouTube">
                 <div class="social-icon social-icon-yt">
                     <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
+                        <path
+                            d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z" />
                     </svg>
                 </div>
                 <div class="social-label">YouTube</div>
@@ -1518,28 +1520,28 @@
     </section>
     <script>
         var selType = '';
-        
+
         function selT(el) {
             document.querySelectorAll('.tc').forEach(function (c) { c.classList.remove('on'); });
             el.classList.add('on');
             selType = el.textContent;
         }
-        
+
         function doSend() {
             var n = document.getElementById('fn').value.trim();
             var e = document.getElementById('fe').value.trim();
             var m = document.getElementById('fm').value.trim();
             var btn = document.querySelector('.send-btn');
             var okMsg = document.getElementById('okMsg');
-            
-            if (!n || !e) { 
-                alert('Please enter your name and email.'); 
-                return; 
+
+            if (!n || !e) {
+                alert('Please enter your name and email.');
+                return;
             }
 
             // Save original button content to preserve your SVG icon
             var originalBtnContent = btn.innerHTML;
-            
+
             // Visual feedback while sending
             btn.innerHTML = 'Sending...';
             btn.style.pointerEvents = 'none';
@@ -1559,36 +1561,36 @@
                 method: 'POST',
                 body: formData
             })
-            .then(function(response) {
-                // Show success message
-                okMsg.style.display = 'block';
-                
-                // Clear the form
-                document.getElementById('fn').value = '';
-                document.getElementById('fe').value = '';
-                document.getElementById('fm').value = '';
-                document.querySelectorAll('.tc').forEach(function (c) { c.classList.remove('on'); });
-                selType = '';
+                .then(function (response) {
+                    // Show success message
+                    okMsg.style.display = 'block';
 
-                // Restore button state
-                btn.innerHTML = originalBtnContent;
-                btn.style.pointerEvents = 'auto';
-                btn.style.opacity = '1';
+                    // Clear the form
+                    document.getElementById('fn').value = '';
+                    document.getElementById('fe').value = '';
+                    document.getElementById('fm').value = '';
+                    document.querySelectorAll('.tc').forEach(function (c) { c.classList.remove('on'); });
+                    selType = '';
 
-                // Hide success message after 5 seconds
-                setTimeout(function() {
-                    okMsg.style.display = 'none';
-                }, 5000);
-            })
-            .catch(function(error) {
-                console.error('Error!', error.message);
-                alert('Oops! Something went wrong. Please try sending your enquiry again.');
-                
-                // Restore button state
-                btn.innerHTML = originalBtnContent;
-                btn.style.pointerEvents = 'auto';
-                btn.style.opacity = '1';
-            });
+                    // Restore button state
+                    btn.innerHTML = originalBtnContent;
+                    btn.style.pointerEvents = 'auto';
+                    btn.style.opacity = '1';
+
+                    // Hide success message after 5 seconds
+                    setTimeout(function () {
+                        okMsg.style.display = 'none';
+                    }, 5000);
+                })
+                .catch(function (error) {
+                    console.error('Error!', error.message);
+                    alert('Oops! Something went wrong. Please try sending your enquiry again.');
+
+                    // Restore button state
+                    btn.innerHTML = originalBtnContent;
+                    btn.style.pointerEvents = 'auto';
+                    btn.style.opacity = '1';
+                });
         }
 
         // ═══════════════════════════════════════════════════════════
@@ -1712,17 +1714,19 @@
 
     <!-- ─── FLOATING SOCIAL BAR ─── -->
     <div class="floating-social">
-        <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g" 
-           class="float-btn float-sp" target="_blank" title="Follow on Spotify">
+        <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g"
+            class="float-btn float-sp" target="_blank" title="Follow on Spotify">
             <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                <path
+                    d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" />
             </svg>
             <span class="float-tooltip">Spotify</span>
         </a>
-        <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" 
-           class="float-btn float-yt" target="_blank" title="Subscribe on YouTube">
+        <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" class="float-btn float-yt" target="_blank"
+            title="Subscribe on YouTube">
             <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
+                <path
+                    d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z" />
             </svg>
             <span class="float-tooltip">YouTube</span>
         </a>
