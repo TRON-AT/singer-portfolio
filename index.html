@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nikhil Shetty</title>
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -1463,7 +1464,7 @@
         <div class="sec-label reveal">Book Nikhil</div>
         <div class="enq-big reveal">Work<br>with <em>me</em></div>
         <p class="enq-sub reveal">
-            Available for corporate events, live gigs, brand anthems, original soundtracks &amp; music collaborations.
+            Available for corporate events, live gigs, brand anthems, original soundtracks & music collaborations.
         </p>
 
         <div class="form-wrap">
@@ -1515,60 +1516,83 @@
             <div class="ci">📍 Mumbai, India</div>
         </div>
     </section>
-
-    <!-- ─── FOOTER ─── -->
-    <footer>
-        <div class="ft-name">Nikhil <em>Shetty</em></div>
-        <div class="ft-links">
-            <a class="ft-link" href="https://www.instagram.com/reel/DMRzInfS3jA/" target="_blank">Instagram</a>
-            <a class="ft-link" href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g"
-                target="_blank">Spotify</a>
-            <a class="ft-link" href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3"
-                target="_blank">YouTube</a>
-            <a class="ft-link" href="https://music.apple.com/in/artist/nikhil-shetty/1036789273" target="_blank">Apple
-                Music</a>
-            <a class="ft-link" href="mailto:shettynikhil03@gmail.com">Email</a>
-        </div>
-    </footer>
-
-    <!-- ─── FLOATING SOCIAL BAR ─── -->
-    <div class="floating-social">
-        <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g" 
-           class="float-btn float-sp" target="_blank" title="Follow on Spotify">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
-            </svg>
-            <span class="float-tooltip">Spotify</span>
-        </a>
-        <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" 
-           class="float-btn float-yt" target="_blank" title="Subscribe on YouTube">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
-            </svg>
-            <span class="float-tooltip">YouTube</span>
-        </a>
-    </div>
-
     <script>
         var selType = '';
+        
         function selT(el) {
             document.querySelectorAll('.tc').forEach(function (c) { c.classList.remove('on'); });
             el.classList.add('on');
             selType = el.textContent;
         }
+        
         function doSend() {
             var n = document.getElementById('fn').value.trim();
             var e = document.getElementById('fe').value.trim();
             var m = document.getElementById('fm').value.trim();
-            if (!n || !e) { alert('Please enter your name and email.'); return; }
-            var s = encodeURIComponent('Booking Enquiry' + (selType ? ' — ' + selType : '') + ' from ' + n);
-            var b = encodeURIComponent('Name: ' + n + '\nEmail: ' + e + '\nType: ' + (selType || 'Not specified') + '\n\nMessage:\n' + m);
-            window.open('mailto:shettynikhil03@gmail.com?subject=' + s + '&body=' + b, '_blank');
-            document.getElementById('okMsg').style.display = 'block';
+            var btn = document.querySelector('.send-btn');
+            var okMsg = document.getElementById('okMsg');
+            
+            if (!n || !e) { 
+                alert('Please enter your name and email.'); 
+                return; 
+            }
+
+            // Save original button content to preserve your SVG icon
+            var originalBtnContent = btn.innerHTML;
+            
+            // Visual feedback while sending
+            btn.innerHTML = 'Sending...';
+            btn.style.pointerEvents = 'none';
+            btn.style.opacity = '0.8';
+
+            // Prepare data to match Apps Script e.parameter mapping
+            var formData = new FormData();
+            formData.append('name', n);
+            formData.append('email', e);
+            formData.append('type', selType || 'Not specified');
+            formData.append('message', m);
+
+            var scriptURL = 'https://script.google.com/macros/s/AKfycbxdYK48h-1d2ZVWxY7_ymrEEl8qHsFojXnJg8k_UzvNANWG4Orr1QqZWmzH5_33SiE/exec';
+
+            // Send data silently in the background
+            fetch(scriptURL, {
+                method: 'POST',
+                body: formData
+            })
+            .then(function(response) {
+                // Show success message
+                okMsg.style.display = 'block';
+                
+                // Clear the form
+                document.getElementById('fn').value = '';
+                document.getElementById('fe').value = '';
+                document.getElementById('fm').value = '';
+                document.querySelectorAll('.tc').forEach(function (c) { c.classList.remove('on'); });
+                selType = '';
+
+                // Restore button state
+                btn.innerHTML = originalBtnContent;
+                btn.style.pointerEvents = 'auto';
+                btn.style.opacity = '1';
+
+                // Hide success message after 5 seconds
+                setTimeout(function() {
+                    okMsg.style.display = 'none';
+                }, 5000);
+            })
+            .catch(function(error) {
+                console.error('Error!', error.message);
+                alert('Oops! Something went wrong. Please try sending your enquiry again.');
+                
+                // Restore button state
+                btn.innerHTML = originalBtnContent;
+                btn.style.pointerEvents = 'auto';
+                btn.style.opacity = '1';
+            });
         }
 
         // ═══════════════════════════════════════════════════════════
-        // PREMIUM SCROLL ANIMATIONS & PARALLAX EFFECTS
+        // PREMIUM SCROLL ANIMATIONS & PARALLAX EFFECTS (Unchanged)
         // ═══════════════════════════════════════════════════════════
 
         // Smooth scroll reveal with staggered timing
@@ -1670,6 +1694,41 @@
             document.body.style.opacity = '1';
         });
     </script>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="ft-name">Nikhil <em>Shetty</em></div>
+        <div class="ft-links">
+            <a class="ft-link" href="https://www.instagram.com/reel/DMRzInfS3jA/" target="_blank">Instagram</a>
+            <a class="ft-link" href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g"
+                target="_blank">Spotify</a>
+            <a class="ft-link" href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3"
+                target="_blank">YouTube</a>
+            <a class="ft-link" href="https://music.apple.com/in/artist/nikhil-shetty/1036789273" target="_blank">Apple
+                Music</a>
+            <a class="ft-link" href="mailto:shettynikhil03@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <!-- ─── FLOATING SOCIAL BAR ─── -->
+    <div class="floating-social">
+        <a href="https://open.spotify.com/album/5rHh8qAxwjOX3Zn4yRqaEh?si=p-qy21wFTtCPmlanLDN17g" 
+           class="float-btn float-sp" target="_blank" title="Follow on Spotify">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+            </svg>
+            <span class="float-tooltip">Spotify</span>
+        </a>
+        <a href="https://youtube.com/@nikhilshettymusic?si=IrNiInTiXMEHlrN3" 
+           class="float-btn float-yt" target="_blank" title="Subscribe on YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/>
+            </svg>
+            <span class="float-tooltip">YouTube</span>
+        </a>
+    </div>
+
+
 
 </body>
 
